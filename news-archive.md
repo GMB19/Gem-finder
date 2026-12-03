@@ -1,5 +1,39 @@
 # News Archive (auto)
 
+## 2026-12-03 — weekly auto-refresh
+
+**RotoBaller (fantasy)**
+- [5 Dynasty Fantasy Football Bold Predictions: Early December Picks](https://www.rotoballer.com/5-dynasty-fantasy-football-bold-predictions-early-december-picks-2026/2010439) (2026-12-03)
+- [Fantasy Football Warning Signals for Week 13? Saquon Barkley, Will Shipley, Konata Mumpfield, Devin Singletary, Hunter Henry](https://www.rotoballer.com/fantasy-football-start-em-sit-em-picks-saquon-barkley-will-shipley-konata-mumpfield-devin-singletary-hunter-henry/2011075) (2026-12-03)
+- [Chiefs vs. Rams TNF Start 'Em, Sit 'Em: Patrick Mahomes, Kenneth Walker, Emmett Johnson, Travis Kelce, Matthew Stafford, Blake Corum, Kyren Williams, Konata Mumpfield, more](https://www.rotoballer.com/fantasy-football-start-em-sit-em-thursday-chiefs-vs-rams-week-13-2026/2009916) (2026-12-03)
+- [WR/CB Matchups to Upgrade and Downgrade - Fantasy Football Week 13](https://www.rotoballer.com/wr-cb-matchups-for-fantasy-football-sleepers-targets-for-week-13-2026/2009063) (2026-12-03)
+- [Start/Sit Chart - All Week 13 Fantasy Football Matchups and Player Ratings](https://www.rotoballer.com/start-sit-chart-week-13-fantasy-football-matchups-for-all-games-2026/2009580) (2026-12-03)
+- [Top 5 Injured Players to Stash for Fantasy Football - Week 13 (2026)](https://www.rotoballer.com/top-5-injured-players-to-stash-fantasy-football-week-13-2026/2009669) (2026-12-03)
+- [Week 13 Fantasy Football Rankings: All League Formats](https://www.rotoballer.com/nfl-fantasy-football-rankings-tiered-ppr/265860) (2026-12-03)
+- [Mid-Week Waiver Wire Rankings for Week 13 (2026): Fantasy Football Pickups for Sam Darnold, Tyrone Tracy Jr., Devin Singletary, Cooper Kupp, Sam Roush, D'Zhaun Stribling, more](https://www.rotoballer.com/mid-week-waiver-wire-rankings-fantasy-football-week-13-2026/2009989) (2026-12-03)
+
+**FantasyPros (fantasy)**
+- [The Primer: Week 13 Edition (2026 Fantasy Football)](https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/) (2026-12-03)
+- [6 Fantasy Football Smash Starts: Week 13 (2026)](https://www.fantasypros.com/2026/12/6-fantasy-football-smash-starts-week-13-2026/) (2026-12-03)
+- [6 Fantasy Football Lineup Landmines: Start/Sit Advice (Week 13)](https://www.fantasypros.com/2026/12/6-fantasy-football-lineup-landmines-start-sit-advice-week-13-2026/) (2026-12-03)
+- [Fantasy Football Rankings: Most Accurate Experts (Week 13)](https://www.fantasypros.com/2026/12/fantasy-football-rankings-most-accurate-experts-week-13-2026/) (2026-12-03)
+- [Fantasy Football Rest of Season Rankings (2026)](https://www.fantasypros.com/2026/12/fantasy-football-rest-of-season-rankings-2026-week-13/) (2026-12-03)
+- [6 Fantasy Football Risers & Fallers: Week 13 (2026)](https://www.fantasypros.com/2026/12/6-fantasy-football-risers-fallers-week-13-2026/) (2026-12-02)
+- [Fantasy Football Trade Advice: Players to Buy, Sell or Hold (Week 13)](https://www.fantasypros.com/2026/12/fantasy-football-trade-advice-players-to-buy-sell-or-hold-week-13-2026/) (2026-12-02)
+- [Fantasy Football Kicker Rankings: Week 13 (2026)](https://www.fantasypros.com/2026/12/fantasy-football-kicker-rankings-week-13-2026/) (2026-12-02)
+
+**ESPN (NFL)** — no matching items this week.
+
+**ProFootballTalk (NFL)**
+- [John Harbaugh: No thoughts about future, but great that J.J. McCarthy's under contract in 2027](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/john-harbaugh-no-thoughts-about-future-but-great-that-j-j-mccarthys-under-contract-in-2027) (2026-12-03)
+- [Jaguars sign QB Carter Bradley to practice squad](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-sign-qb-carter-bradley-to-practice-squad) (2026-12-03)
+- [Kenneth Walker officially off injury report, set to return vs. Rams](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kenneth-walker-officially-off-injury-report-set-to-return-vs-rams) (2026-12-02)
+- [Brian Schottenheimer: I don't listen to the noise because it doesn't help me do my job](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brian-schottenheimer-i-dont-listen-to-the-noise-because-it-doesnt-help-me-do-my-job) (2026-12-03)
+- [Tyrel Dodson: I should’ve had a pick-six, but I wanted to stiff-arm Baker Mayfield](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tyrel-dodson-i-shouldve-had-a-pick-six-but-i-wanted-to-stiff-arm-baker-mayfield) (2026-12-03)
+- [Ex-Packer Equanimeous St. Brown believes Aaron Rodgers about Mike McCarthy](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ex-packer-equanimeous-st-brown-believes-aaron-rodgers-about-mike-mccarthy) (2026-12-03)
+- [Brandon Aiyuk won't say whether he paid $1.1 million for No. 11](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brandon-aiyuk-wont-say-whether-he-paid-1-1-million-for-no-11) (2026-12-03)
+- [DeSean Jackson is expected to leave Delaware State for Bethune-Cookman](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/desean-jackson-is-expected-to-leave-delaware-state-for-bethune-cookman) (2026-12-03)
+
 ## 2026-11-25 — weekly auto-refresh
 
 **RotoBaller (fantasy)**
