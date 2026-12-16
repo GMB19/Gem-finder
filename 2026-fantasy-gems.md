@@ -10,42 +10,42 @@
 
 ## ⚡ Auto-Refreshed News — updates every Wednesday
 
-> **Last auto-refresh:** 2026-12-10 · **Next auto-refresh:** Wednesday, 2026-12-16 ~7:00 AM ET · **Source feeds:** RotoBaller, FantasyPros, ESPN NFL, ProFootballTalk (public RSS) · driven by `.github/workflows/update-gems.yml` + `.github/scripts/update_report.py`.
+> **Last auto-refresh:** 2026-12-16 · **Next auto-refresh:** Wednesday, 2026-12-23 ~7:00 AM ET · **Source feeds:** RotoBaller, FantasyPros, ESPN NFL, ProFootballTalk (public RSS) · driven by `.github/workflows/update-gems.yml` + `.github/scripts/update_report.py`.
 >
 > This section is fully automated — a GitHub Action rewrites it every Wednesday morning from the latest headlines and stamps the date. The gem tiers and editorial sections elsewhere in this file are maintained by a human (re-run the research to refresh them).
 
 <!-- AUTO-NEWS-START -->
 **RotoBaller (fantasy)**
-- [Sneaky Starts, Pivot Plays, and Waiver Wire Streamers for Week 14 Fantasy Football](https://www.rotoballer.com/fantasy-football-sneaky-waiver-wire-pickups-starts-for-week-14-2026/2017162) (2026-12-10)
-- [When Is Tee Higgins Coming Back - Week 14 Fantasy Football Injury Return Update (2026)](https://www.rotoballer.com/when-is-tee-higgins-coming-back-week-14-fantasy-football-injury-return-update-2026/2016022) (2026-12-09)
-- [Is Bhayshul Tuten Out for the Season? Injury Update and Fantasy Football Outlook (Week 14)](https://www.rotoballer.com/is-bhayshul-tuten-out-for-the-season-injury-update-and-fantasy-football-outlook-week-14/2016038) (2026-12-09)
-- [TNF Start/Sit Chart - Week 14 Fantasy Football Matchups for Thursday Night Football](https://www.rotoballer.com/tnf-start-sit-chart-week-14-fantasy-football-matchups-for-thursday-night-football/2016058) (2026-12-09)
-- [Week 14 Fantasy Football Projections (Half PPR): RB, WR, TE, QB, D/ST, K](https://www.rotoballer.com/fantasy-football-projections-for-week-14-rb-wr-qb-te-d-st-k-2026/2016900) (2026-12-09)
-- [5 Potential Fantasy Football League-Winners: Breakout Candidates for the Fantasy Playoffs](https://www.rotoballer.com/5-fantasy-football-league-winners-fantasy-playoffs-breakouts-2026/2016682) (2026-12-09)
-- [Top 5 Injured Players to Stash for Fantasy Football - Week 14 (2026)](https://www.rotoballer.com/top-5-injured-players-to-stash-fantasy-football-week-14-2026/2016294) (2026-12-09)
-- [Well-Known Fantasy Football Players - Drop, Hold, or Sell Low for Week 14](https://www.rotoballer.com/well-known-fantasy-football-players-drop-hold-or-sell-low-for-week-14-2026/2014964) (2026-12-09)
+- [Week 15 Fantasy Football Projections (Half PPR): RB, WR, TE, QB, D/ST, K](https://www.rotoballer.com/fantasy-football-projections-for-week-15-rb-wr-qb-te-d-st-k-2026/2023160) (2026-12-16)
+- [Top 5 Injured Players to Stash for Fantasy Football - Week 15 (2026)](https://www.rotoballer.com/top-5-injured-players-to-stash-fantasy-football-week-15-2026/2022413) (2026-12-16)
+- [Sneaky Starts, Pivot Plays, and Waiver Wire Streamers for Week 15 Fantasy Football](https://www.rotoballer.com/fantasy-football-sneaky-waiver-wire-pickups-starts-for-week-15-2026/2023078) (2026-12-16)
+- [Should I Pickup Dylan Sampson or Raheim Sanders? Fantasy Football Waiver Wire Pickups for Week 15](https://www.rotoballer.com/should-i-pickup-dylan-sampson-or-raheim-sanders-waiver-wire-pickups-for-week-15-2026/2022251) (2026-12-16)
+- [8 Potential Fantasy Football League-Losers: Bust Candidates for the Fantasy Playoffs](https://www.rotoballer.com/8-fantasy-football-league-losers-fantasy-playoffs-busts-2026/2022146) (2026-12-16)
+- [Fantasy Football Playoffs Running Back Rankings - Weeks 15, 16, 17 (2026)](https://www.rotoballer.com/fantasy-football-playoffs-running-back-rankings-weeks-15-16-17-2026/2022044) (2026-12-16)
+- [Rest-Of-Season Fantasy Football Rankings: Playoff Updates](https://www.rotoballer.com/fantasy-football-playoffs-rankings-top-200-for-weeks-15-17-2026/2022525) (2026-12-16)
+- [Start/Sit Chart - All Week 15 Fantasy Football Matchups and Player Ratings](https://www.rotoballer.com/start-sit-chart-week-15-fantasy-football-matchups-for-all-games-2026/2022110) (2026-12-16)
 
 **FantasyPros (fantasy)**
-- [6 Fantasy Football Risers & Fallers: Week 14 (2026)](https://www.fantasypros.com/2026/12/6-fantasy-football-risers-fallers-week-14-2026/) (2026-12-09)
-- [Fantasy Football Rankings: Most Accurate Experts (Week 14)](https://www.fantasypros.com/2026/12/fantasy-football-rankings-most-accurate-experts-week-14-2026/) (2026-12-09)
-- [Fantasy Football Week 14 Start/Sit Advice: Waiver Wire Pickups & Streamers](https://www.fantasypros.com/2026/12/fantasy-football-week-14-start-sit-advice-waiver-wire-pickups-streamers-2026/) (2026-12-09)
-- [Fantasy Football Week 14 Injury Report: News & Updates](https://www.fantasypros.com/2026/12/fantasy-football-week-14-injury-report-news-updates-2026/) (2026-12-09)
-- [Beyond the Waiver Wire: Fantasy Football Moves to Make (Week 14)](https://www.fantasypros.com/2026/12/beyond-the-waiver-wire-fantasy-football-moves-to-make-week-14-advice/) (2026-12-09)
-- [Let’s Stream Defenses: Week 14 (2026 Fantasy Football)](https://www.fantasypros.com/2026/12/lets-stream-defenses-week-14-2026-fantasy-football/) (2026-12-08)
-- [9 Week 14 Waiver Wire Pickups & Streamers (2026)](https://www.fantasypros.com/2026/12/9-week-14-waiver-wire-pickups-streamers-2026/) (2026-12-08)
-- [Fantasy Football Trade Advice: Players to Buy, Sell or Hold (Week 14)](https://www.fantasypros.com/2026/12/fantasy-football-trade-advice-players-to-buy-sell-or-hold-week-14-2026/) (2026-12-08)
+- [10 Fantasy Football Players With the Highest Playoff Rates in 2026](https://www.fantasypros.com/2026/12/10-fantasy-football-players-with-the-highest-playoff-rates-in-2026/) (2026-12-16)
+- [Fantasy Football Busts: 6 Players on the Fewest Playoff Teams in 2026](https://www.fantasypros.com/2026/12/fantasy-football-busts-6-players-on-the-fewest-playoff-teams-in-2026/) (2026-12-16)
+- [6 Fantasy Football Risers & Fallers: Week 15 (2026)](https://www.fantasypros.com/2026/12/6-fantasy-football-risers-fallers-week-15-2026/) (2026-12-16)
+- [Fantasy Football Rankings: Most Accurate Experts (Week 15)](https://www.fantasypros.com/2026/12/fantasy-football-rankings-most-accurate-experts-week-15-2026/) (2026-12-16)
+- [Week 15 Fantasy Football Start/Sit: Anthony Richardson Sr., Pat Bryant, Cade Otton](https://www.fantasypros.com/2026/12/week-15-fantasy-football-start-sit-anthony-richardson-sr-pat-bryant-cade-otton/) (2026-12-16)
+- [Beyond the Waiver Wire: Fantasy Football Moves to Make (Week 15)](https://www.fantasypros.com/2026/12/beyond-the-waiver-wire-fantasy-football-moves-to-make-week-15-2/) (2026-12-16)
+- [Let’s Stream Defenses: Week 15 (2026 Fantasy Football)](https://www.fantasypros.com/2026/12/lets-stream-defenses-week-15-2026-fantasy-football/) (2026-12-15)
+- [6 Week 15 Waiver Wire Pickups & Streamers (2026 Fantasy Football)](https://www.fantasypros.com/2026/12/6-week-15-waiver-wire-pickups-streamers-2026-fantasy-football/) (2026-12-15)
 
 **ESPN (NFL)** — no matching items this week.
 
 **ProFootballTalk (NFL)**
-- [Injury report confirms Jayden Daniels' limited participation in Wednesday's practice](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/injury-report-confirms-jayden-daniels-limited-participation-in-wednesdays-practice) (2026-12-09)
-- [49ers promote WR Brandin Cooks from the practice squad, place DL C.J. West on IR](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-promote-wr-brandin-cooks-from-the-practice-squad-place-dl-c-j-west-on-ir) (2026-12-09)
-- [NFL suspends free agent Perrion Winfrey for a year](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-suspends-free-agent-perrion-winfrey-for-a-year) (2026-12-10)
-- [Jalen Hurts returns to Eagles' facility, participates in meetings](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jalen-hurts-returns-to-eagles-facility-participates-in-meetings) (2026-12-10)
-- [Justin Herbert looks forward to Shane Day's opportunity to call plays](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-herbert-looks-forward-to-shane-days-opportunity-to-call-plays) (2026-12-10)
-- [Brendan Sorsby wishes he'd taken accountability sooner](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brendan-sorsby-wishes-hed-taken-accountability-sooner) (2026-12-10)
-- [Cowboys-Seahawks averaged 19.4 million on Monday night](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-seahawks-averaged-19-4-million-on-monday-night) (2026-12-10)
-- [Shedeur Sanders calls facing Kevin Stefanski's Falcons "just another game"](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/shedeur-sanders-calls-facing-kevin-stefanskis-falcons-just-another-game) (2026-12-10)
+- [Giants bench K Dominic Zvada, but he will remain on roster](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-bench-k-dominic-zvada-but-he-will-remain-on-roster) (2026-12-16)
+- [Lions sign Kelvin Beachum, Chris Hubbard to their active roster](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-sign-kelvin-beachum-chris-hubbard-to-their-active-roster) (2026-12-16)
+- [Steelers place Travis Homer on injured reserve](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-place-travis-homer-on-injured-reserve) (2026-12-16)
+- [Ravens to figure out this week if Trey Hendrickson will return this season](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-to-figure-out-this-week-if-trey-hendrickson-will-return-this-season) (2026-12-16)
+- [Anthony Richardson: I want to show I can be the Colts' franchise quarterback](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/anthony-richardson-i-want-to-show-i-can-be-the-colts-franchise-quarterback) (2026-12-16)
+- [Bears designate DB Coby Bryant to return to practice](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-designate-cb-coby-bryant-to-return-to-practice) (2026-12-16)
+- [Baker Mayfield: Bucky Irving's more than a teammate, I'll support him no matter what](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/baker-mayfield-bucky-irvings-more-than-a-teammate-ill-support-him-no-matter-what) (2026-12-16)
+- [Jaycee Horn limited in return to Panthers practice](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaycee-horn-limited-in-return-to-panthers-practice) (2026-12-16)
 <!-- AUTO-NEWS-END -->
 
 ---
