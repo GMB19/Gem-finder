@@ -1,5 +1,39 @@
 # News Archive (auto)
 
+## 2026-12-23 — weekly auto-refresh
+
+**RotoBaller (fantasy)**
+- [Video: Week 16 Defense (D/ST) Must Starts for Fantasy Football](https://www.rotoballer.com/radio/video-week-16-defense-d-st-fantasy-football-must-starts-2026/2029267/) (2026-12-23)
+- [Start/Sit Chart - All Week 16 Fantasy Football Matchups and Player Ratings](https://www.rotoballer.com/start-sit-chart-week-16-fantasy-football-matchups-for-all-games-2026/2028888) (2026-12-23)
+- [Week 16 Fantasy Football Matchups We Love - Start 'Em, Sit 'Em Picks](https://www.rotoballer.com/fantasy-football-matchups-we-love-start-em-sit-em-picks-for-week-16-2026/2028677) (2026-12-23)
+- [Christmas Day Fantasy Football Start 'Em, Sit 'Em - Jordan Love, Josh Jacobs, Matthew Golden, Christian Watson, Caleb Williams, Rome Odunze, Josh Allen, James Cook III, DJ Moore, Bo Nix, Jonah Coleman, Pat Bryant, Blake Corum, Davante Adams, Sam Darnold, Jaxon Smith-Njigba, Zach Charbonnet](https://www.rotoballer.com/fantasy-football-start-em-sit-em-christmas-friday-week-16-2026/2028498) (2026-12-23)
+- [Defenses (DEF) to Start in Week 17 (2026): Best Fantasy Football Playoffs Streaming Options](https://www.rotoballer.com/defenses-def-to-start-in-week-17-2026-best-fantasy-football-playoffs-streaming-options/2029166) (2026-12-23)
+- [Week 16 Fantasy Football Rankings: All League Formats](https://www.rotoballer.com/nfl-fantasy-football-rankings-tiered-ppr/265860) (2026-12-23)
+- [Mid-Week Waiver Wire Rankings for Week 16 (2026): Fantasy Football Pickups for Tank Bigsby, Brian Robinson Jr., Keenan Allen, Reggie Virgil, Gunnar Helm, Shedeur Sanders, more](https://www.rotoballer.com/mid-week-waiver-wire-rankings-fantasy-football-week-16-2026/2028996) (2026-12-23)
+- [Week 16 Lineup Busts? Fantasy Football Players to Consider Sitting](https://www.rotoballer.com/week-16-lineup-busts-fantasy-football-start-em-sit-em-picks-2026/2027633) (2026-12-23)
+
+**FantasyPros (fantasy)**
+- [The Primer: Week 16 Edition (2026 Fantasy Football)](https://www.fantasypros.com/2026/12/the-primer-week-16-edition-2026-fantasy-football/) (2026-12-23)
+- [Fantasy Football Rankings, Tiers & Start/Sit Advice (Week 16)](https://www.fantasypros.com/2026/12/fantasy-football-rankings-tiers-start-sit-advice-week-16-2026/) (2026-12-23)
+- [10 Fantasy Football Stats You Need to Know (Week 16)](https://www.fantasypros.com/2026/12/10-fantasy-football-stats-you-need-to-know-week-16-2026/) (2026-12-23)
+- [6 Fantasy Football Risers & Fallers: Week 16 (2026)](https://www.fantasypros.com/2026/12/6-fantasy-football-risers-fallers-week-16-2026/) (2026-12-23)
+- [Fantasy Football Start/Sit Lineup Advice: Tight Ends (Week 16)](https://www.fantasypros.com/2026/12/fantasy-football-start-sit-lineup-advice-tight-ends-week-16-2026/) (2026-12-23)
+- [Fantasy Football Start/Sit Lineup Advice: Wide Receivers (Week 16)](https://www.fantasypros.com/2026/12/fantasy-football-start-sit-lineup-advice-wide-receivers-week-16-2026/) (2026-12-23)
+- [Fantasy Football Start/Sit Lineup Advice: Running Backs (Week 16)](https://www.fantasypros.com/2026/12/fantasy-football-start-sit-lineup-advice-running-backs-week-16-2026/) (2026-12-23)
+- [Fantasy Football Start/Sit Lineup Advice: Quarterbacks (Week 16)](https://www.fantasypros.com/2026/12/fantasy-football-start-sit-lineup-advice-quarterbacks-week-16-2026/) (2026-12-23)
+
+**ESPN (NFL)** — no matching items this week.
+
+**ProFootballTalk (NFL)**
+- [Indiana WR Charlie Becker declares for 2027 NFL Draft](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/indiana-wr-charlie-becker-declares-for-2027-nfl-draft) (2026-12-23)
+- [Jim Harbaugh on draft implications of playing Dolphins: We want to win, like every game](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jim-harbaugh-on-draft-implications-of-playing-dolphins-we-want-to-win-like-every-game) (2026-12-23)
+- [James Cook's contract becomes more and more glaring](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/james-cooks-contract-becomes-more-and-more-glaring) (2026-12-23)
+- [Report: Eagles DL Byron Young out for season with pectoral injury](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-eagles-dl-byron-young-out-for-season-with-pectoral-injury) (2026-12-23)
+- [Report: Mason Rudolph has "extensive" hamstring injury, could miss rest of regular season](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-mason-rudolph-has-extensive-hamstring-injury-could-miss-rest-of-regular-season) (2026-12-22)
+- [Bears sign C.J. Gardner-Johnson to practice squad](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-sign-c-j-gardner-johnson-to-practice-squad) (2026-12-21)
+- [Ben Roethlisberger offers (jokingly, we think) to coach the Steelers](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ben-roethlisberger-offers-jokingly-we-think-to-coach-the-steelers) (2026-12-23)
+- [Packers won't have Brandon Cisse this week, hope he's back before end of season](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-wont-have-brandon-cisse-this-week-hope-hes-back-before-end-of-season) (2026-12-23)
+
 ## 2026-12-16 — weekly auto-refresh
 
 **RotoBaller (fantasy)**
@@ -441,37 +475,3 @@
 - [Raiders CB Hezekiah Masses is the AFC defensive player of the week](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/raiders-cb-hezekiah-masses-is-the-afc-defensive-player-of-the-week) (2026-09-23)
 - [Devin Lloyd turns big game into NFC defensive player of the week award](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/devin-lloyd-turns-big-game-into-nfc-defensive-player-of-the-week-award) (2026-09-23)
 - [Jaxson Dart is "expected" to have season-ending knee surgery](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaxson-dart-is-expected-to-have-season-ending-knee-surgery) (2026-09-23)
-
-## 2026-09-16 — weekly auto-refresh
-
-**RotoBaller (fantasy)**
-- [Should I Drop Jordyn Tyson? Fantasy Football Outlook for Week 2 (2026)](https://www.rotoballer.com/should-i-drop-jordyn-tyson-for-fantasy-football-week-2-2026/1932139) (2026-09-16)
-- [Week 3 College Fantasy Football Rankings (Top 300) - RB, WR, QB, TE](https://www.rotoballer.com/week-3-college-fantasy-football-rankings-top-300-2026/1932734) (2026-09-16)
-- [2026 Fantasy Football Rankings: All League Formats](https://www.rotoballer.com/nfl-fantasy-football-rankings-tiered-ppr/265860) (2026-09-16)
-- [Week 2 Waiver Wire Rankings - Fantasy Football Pickups Include Devaughn Vele, Kaelon Black, Tre Harris, Kendre Miller, Rashod Bateman, more](https://www.rotoballer.com/waiver-wire-rankings-fantasy-football-week-2-2026/1930758) (2026-09-16)
-- [Should I Drop Carnell Tate? Fantasy Football Outlook for Week 2 (2026)](https://www.rotoballer.com/should-i-drop-carnell-tate-for-fantasy-football-week-2-2026/1931869) (2026-09-16)
-- [Start/Sit Chart - All Week 2 Fantasy Football Matchups and Player Ratings](https://www.rotoballer.com/start-sit-chart-week-2-fantasy-football-matchups-for-all-games-2026/1932329) (2026-09-16)
-- [Week 3 College Fantasy Football Running Back Rankings](https://www.rotoballer.com/week-3-college-fantasy-football-running-back-rankings-cfb-2026/1932712) (2026-09-16)
-- [Rest-of-Season Fantasy Football Rankings: Week 2 Updates for Top 200 (2026)](https://www.rotoballer.com/ros-fantasy-football-rankings-top-200-for-week-2-2026/1932479) (2026-09-16)
-
-**FantasyPros (fantasy)**
-- [Fantasy Football Rankings: Most Accurate Experts (Week 2)](https://www.fantasypros.com/2026/09/fantasy-football-rankings-most-accurate-experts-week-2-2026/) (2026-09-16)
-- [Beyond the Waiver Wire: Fantasy Football Moves to Make (Week 2)](https://www.fantasypros.com/2026/09/beyond-the-waiver-wire-fantasy-football-moves-to-make-week-2-2026/) (2026-09-16)
-- [6 Fantasy Football Risers & Fallers: Week 2 (2026)](https://www.fantasypros.com/2026/09/6-fantasy-football-risers-fallers-week-2-2026/) (2026-09-16)
-- [Fantasy Football Points Allowed: Best & Worst Matchups (Week 2)](https://www.fantasypros.com/2026/09/fantasy-football-points-allowed-best-worst-matchups-week-2-2026/) (2026-09-16)
-- [Dynasty Fantasy Football Trade Advice: Buy, Sell or Hold (2026)](https://www.fantasypros.com/2026/09/dynasty-fantasy-football-trade-advice-buy-sell-or-hold-2026-week-2/) (2026-09-16)
-- [Fantasy Football Start/Sit Advice: Safe & Risky Picks (Week 2)](https://www.fantasypros.com/2026/09/fantasy-football-start-sit-advice-safe-risky-picks-week-2-2026/) (2026-09-16)
-- [Dynasty Fantasy Football Risers & Fallers: Week 1 (2026)](https://www.fantasypros.com/2026/09/dynasty-fantasy-football-risers-fallers-2026/) (2026-09-16)
-- [Fantasy Football Start/Sit: Isaiah Likely, Deebo Samuel, Harold Fannin](https://www.fantasypros.com/2026/09/fantasy-football-start-sit-isaiah-likely-deebo-samuel-harold-fannin/) (2026-09-16)
-
-**ESPN (NFL)** — no matching items this week.
-
-**ProFootballTalk (NFL)**
-- [Falcons sign TE Nick Muse to 53-man roster, put DL Da'Shawn Hand on IR](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-sign-te-nick-muse-to-53-man-roster-put-dl-dashawn-hand-on-ir) (2026-09-16)
-- [Jaguars place B.J. Green on IR, sign Jack Kiser to 53-man roster](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-place-b-j-green-on-ir-sign-jack-kiser-to-53-man-roster) (2026-09-16)
-- [Eagles restructure Nolan Smith's contract](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-restructure-nolan-smiths-contract) (2026-09-16)
-- [PFT's Week 2 2026 NFL power rankings](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-2-2026-nfl-power-rankings) (2026-09-15)
-- [Packers sign WR Bo Melton to active roster](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-sign-wr-bo-melton-to-active-roster) (2026-09-14)
-- [Zack Baun is the NFC defensive player of the week](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zack-baun-is-the-nfc-defensive-player-of-the-week) (2026-09-16)
-- [T.J. Watt earns record-tying ninth AFC defensive player of the week award](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/t-j-watt-earns-record-tying-ninth-afc-defensive-player-of-the-week-award) (2026-09-16)
-- [D'Andre Swift named the NFC offensive player of the week](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dandre-swift-named-the-nfc-offensive-player-of-the-week) (2026-09-16)

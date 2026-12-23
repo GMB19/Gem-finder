@@ -10,42 +10,42 @@
 
 ## ⚡ Auto-Refreshed News — updates every Wednesday
 
-> **Last auto-refresh:** 2026-12-16 · **Next auto-refresh:** Wednesday, 2026-12-23 ~7:00 AM ET · **Source feeds:** RotoBaller, FantasyPros, ESPN NFL, ProFootballTalk (public RSS) · driven by `.github/workflows/update-gems.yml` + `.github/scripts/update_report.py`.
+> **Last auto-refresh:** 2026-12-23 · **Next auto-refresh:** Wednesday, 2026-12-30 ~7:00 AM ET · **Source feeds:** RotoBaller, FantasyPros, ESPN NFL, ProFootballTalk (public RSS) · driven by `.github/workflows/update-gems.yml` + `.github/scripts/update_report.py`.
 >
 > This section is fully automated — a GitHub Action rewrites it every Wednesday morning from the latest headlines and stamps the date. The gem tiers and editorial sections elsewhere in this file are maintained by a human (re-run the research to refresh them).
 
 <!-- AUTO-NEWS-START -->
 **RotoBaller (fantasy)**
-- [Week 15 Fantasy Football Projections (Half PPR): RB, WR, TE, QB, D/ST, K](https://www.rotoballer.com/fantasy-football-projections-for-week-15-rb-wr-qb-te-d-st-k-2026/2023160) (2026-12-16)
-- [Top 5 Injured Players to Stash for Fantasy Football - Week 15 (2026)](https://www.rotoballer.com/top-5-injured-players-to-stash-fantasy-football-week-15-2026/2022413) (2026-12-16)
-- [Sneaky Starts, Pivot Plays, and Waiver Wire Streamers for Week 15 Fantasy Football](https://www.rotoballer.com/fantasy-football-sneaky-waiver-wire-pickups-starts-for-week-15-2026/2023078) (2026-12-16)
-- [Should I Pickup Dylan Sampson or Raheim Sanders? Fantasy Football Waiver Wire Pickups for Week 15](https://www.rotoballer.com/should-i-pickup-dylan-sampson-or-raheim-sanders-waiver-wire-pickups-for-week-15-2026/2022251) (2026-12-16)
-- [8 Potential Fantasy Football League-Losers: Bust Candidates for the Fantasy Playoffs](https://www.rotoballer.com/8-fantasy-football-league-losers-fantasy-playoffs-busts-2026/2022146) (2026-12-16)
-- [Fantasy Football Playoffs Running Back Rankings - Weeks 15, 16, 17 (2026)](https://www.rotoballer.com/fantasy-football-playoffs-running-back-rankings-weeks-15-16-17-2026/2022044) (2026-12-16)
-- [Rest-Of-Season Fantasy Football Rankings: Playoff Updates](https://www.rotoballer.com/fantasy-football-playoffs-rankings-top-200-for-weeks-15-17-2026/2022525) (2026-12-16)
-- [Start/Sit Chart - All Week 15 Fantasy Football Matchups and Player Ratings](https://www.rotoballer.com/start-sit-chart-week-15-fantasy-football-matchups-for-all-games-2026/2022110) (2026-12-16)
+- [Video: Week 16 Defense (D/ST) Must Starts for Fantasy Football](https://www.rotoballer.com/radio/video-week-16-defense-d-st-fantasy-football-must-starts-2026/2029267/) (2026-12-23)
+- [Start/Sit Chart - All Week 16 Fantasy Football Matchups and Player Ratings](https://www.rotoballer.com/start-sit-chart-week-16-fantasy-football-matchups-for-all-games-2026/2028888) (2026-12-23)
+- [Week 16 Fantasy Football Matchups We Love - Start 'Em, Sit 'Em Picks](https://www.rotoballer.com/fantasy-football-matchups-we-love-start-em-sit-em-picks-for-week-16-2026/2028677) (2026-12-23)
+- [Christmas Day Fantasy Football Start 'Em, Sit 'Em - Jordan Love, Josh Jacobs, Matthew Golden, Christian Watson, Caleb Williams, Rome Odunze, Josh Allen, James Cook III, DJ Moore, Bo Nix, Jonah Coleman, Pat Bryant, Blake Corum, Davante Adams, Sam Darnold, Jaxon Smith-Njigba, Zach Charbonnet](https://www.rotoballer.com/fantasy-football-start-em-sit-em-christmas-friday-week-16-2026/2028498) (2026-12-23)
+- [Defenses (DEF) to Start in Week 17 (2026): Best Fantasy Football Playoffs Streaming Options](https://www.rotoballer.com/defenses-def-to-start-in-week-17-2026-best-fantasy-football-playoffs-streaming-options/2029166) (2026-12-23)
+- [Week 16 Fantasy Football Rankings: All League Formats](https://www.rotoballer.com/nfl-fantasy-football-rankings-tiered-ppr/265860) (2026-12-23)
+- [Mid-Week Waiver Wire Rankings for Week 16 (2026): Fantasy Football Pickups for Tank Bigsby, Brian Robinson Jr., Keenan Allen, Reggie Virgil, Gunnar Helm, Shedeur Sanders, more](https://www.rotoballer.com/mid-week-waiver-wire-rankings-fantasy-football-week-16-2026/2028996) (2026-12-23)
+- [Week 16 Lineup Busts? Fantasy Football Players to Consider Sitting](https://www.rotoballer.com/week-16-lineup-busts-fantasy-football-start-em-sit-em-picks-2026/2027633) (2026-12-23)
 
 **FantasyPros (fantasy)**
-- [10 Fantasy Football Players With the Highest Playoff Rates in 2026](https://www.fantasypros.com/2026/12/10-fantasy-football-players-with-the-highest-playoff-rates-in-2026/) (2026-12-16)
-- [Fantasy Football Busts: 6 Players on the Fewest Playoff Teams in 2026](https://www.fantasypros.com/2026/12/fantasy-football-busts-6-players-on-the-fewest-playoff-teams-in-2026/) (2026-12-16)
-- [6 Fantasy Football Risers & Fallers: Week 15 (2026)](https://www.fantasypros.com/2026/12/6-fantasy-football-risers-fallers-week-15-2026/) (2026-12-16)
-- [Fantasy Football Rankings: Most Accurate Experts (Week 15)](https://www.fantasypros.com/2026/12/fantasy-football-rankings-most-accurate-experts-week-15-2026/) (2026-12-16)
-- [Week 15 Fantasy Football Start/Sit: Anthony Richardson Sr., Pat Bryant, Cade Otton](https://www.fantasypros.com/2026/12/week-15-fantasy-football-start-sit-anthony-richardson-sr-pat-bryant-cade-otton/) (2026-12-16)
-- [Beyond the Waiver Wire: Fantasy Football Moves to Make (Week 15)](https://www.fantasypros.com/2026/12/beyond-the-waiver-wire-fantasy-football-moves-to-make-week-15-2/) (2026-12-16)
-- [Let’s Stream Defenses: Week 15 (2026 Fantasy Football)](https://www.fantasypros.com/2026/12/lets-stream-defenses-week-15-2026-fantasy-football/) (2026-12-15)
-- [6 Week 15 Waiver Wire Pickups & Streamers (2026 Fantasy Football)](https://www.fantasypros.com/2026/12/6-week-15-waiver-wire-pickups-streamers-2026-fantasy-football/) (2026-12-15)
+- [The Primer: Week 16 Edition (2026 Fantasy Football)](https://www.fantasypros.com/2026/12/the-primer-week-16-edition-2026-fantasy-football/) (2026-12-23)
+- [Fantasy Football Rankings, Tiers & Start/Sit Advice (Week 16)](https://www.fantasypros.com/2026/12/fantasy-football-rankings-tiers-start-sit-advice-week-16-2026/) (2026-12-23)
+- [10 Fantasy Football Stats You Need to Know (Week 16)](https://www.fantasypros.com/2026/12/10-fantasy-football-stats-you-need-to-know-week-16-2026/) (2026-12-23)
+- [6 Fantasy Football Risers & Fallers: Week 16 (2026)](https://www.fantasypros.com/2026/12/6-fantasy-football-risers-fallers-week-16-2026/) (2026-12-23)
+- [Fantasy Football Start/Sit Lineup Advice: Tight Ends (Week 16)](https://www.fantasypros.com/2026/12/fantasy-football-start-sit-lineup-advice-tight-ends-week-16-2026/) (2026-12-23)
+- [Fantasy Football Start/Sit Lineup Advice: Wide Receivers (Week 16)](https://www.fantasypros.com/2026/12/fantasy-football-start-sit-lineup-advice-wide-receivers-week-16-2026/) (2026-12-23)
+- [Fantasy Football Start/Sit Lineup Advice: Running Backs (Week 16)](https://www.fantasypros.com/2026/12/fantasy-football-start-sit-lineup-advice-running-backs-week-16-2026/) (2026-12-23)
+- [Fantasy Football Start/Sit Lineup Advice: Quarterbacks (Week 16)](https://www.fantasypros.com/2026/12/fantasy-football-start-sit-lineup-advice-quarterbacks-week-16-2026/) (2026-12-23)
 
 **ESPN (NFL)** — no matching items this week.
 
 **ProFootballTalk (NFL)**
-- [Giants bench K Dominic Zvada, but he will remain on roster](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-bench-k-dominic-zvada-but-he-will-remain-on-roster) (2026-12-16)
-- [Lions sign Kelvin Beachum, Chris Hubbard to their active roster](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-sign-kelvin-beachum-chris-hubbard-to-their-active-roster) (2026-12-16)
-- [Steelers place Travis Homer on injured reserve](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-place-travis-homer-on-injured-reserve) (2026-12-16)
-- [Ravens to figure out this week if Trey Hendrickson will return this season](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-to-figure-out-this-week-if-trey-hendrickson-will-return-this-season) (2026-12-16)
-- [Anthony Richardson: I want to show I can be the Colts' franchise quarterback](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/anthony-richardson-i-want-to-show-i-can-be-the-colts-franchise-quarterback) (2026-12-16)
-- [Bears designate DB Coby Bryant to return to practice](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-designate-cb-coby-bryant-to-return-to-practice) (2026-12-16)
-- [Baker Mayfield: Bucky Irving's more than a teammate, I'll support him no matter what](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/baker-mayfield-bucky-irvings-more-than-a-teammate-ill-support-him-no-matter-what) (2026-12-16)
-- [Jaycee Horn limited in return to Panthers practice](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaycee-horn-limited-in-return-to-panthers-practice) (2026-12-16)
+- [Indiana WR Charlie Becker declares for 2027 NFL Draft](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/indiana-wr-charlie-becker-declares-for-2027-nfl-draft) (2026-12-23)
+- [Jim Harbaugh on draft implications of playing Dolphins: We want to win, like every game](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jim-harbaugh-on-draft-implications-of-playing-dolphins-we-want-to-win-like-every-game) (2026-12-23)
+- [James Cook's contract becomes more and more glaring](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/james-cooks-contract-becomes-more-and-more-glaring) (2026-12-23)
+- [Report: Eagles DL Byron Young out for season with pectoral injury](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-eagles-dl-byron-young-out-for-season-with-pectoral-injury) (2026-12-23)
+- [Report: Mason Rudolph has "extensive" hamstring injury, could miss rest of regular season](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-mason-rudolph-has-extensive-hamstring-injury-could-miss-rest-of-regular-season) (2026-12-22)
+- [Bears sign C.J. Gardner-Johnson to practice squad](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-sign-c-j-gardner-johnson-to-practice-squad) (2026-12-21)
+- [Ben Roethlisberger offers (jokingly, we think) to coach the Steelers](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ben-roethlisberger-offers-jokingly-we-think-to-coach-the-steelers) (2026-12-23)
+- [Packers won't have Brandon Cisse this week, hope he's back before end of season](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-wont-have-brandon-cisse-this-week-hope-hes-back-before-end-of-season) (2026-12-23)
 <!-- AUTO-NEWS-END -->
 
 ---
